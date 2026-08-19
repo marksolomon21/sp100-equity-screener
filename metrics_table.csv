@@ -1,0 +1,102 @@
+ticker,company_name,sector,industry,pe,pb,revenue_growth,eps_growth,profitability_value,profitability_label,net_margin,leverage_value,leverage_label,leverage_direction,current_ratio
+AAPL,Apple Inc.,Technology,Consumer Electronics,34.56900452488688,41.5203804347826,0.164,0.287,1.4875101,ROE,0.27618998,78.445,Debt/Equity,lower_better,1.003
+ABBV,AbbVie,Healthcare,Drug Manufacturers - General,70.51549295774649,,0.102,,0.105100006,ROA (substituted for ROE - negative equity),0.098000005,,Debt/Equity,lower_better,0.809
+ABT,Abbott Laboratories,Healthcare,Medical Devices,34.927215189873415,3.736669262281207,0.13,-0.475,0.10576,ROE,0.116450004,63.212,Debt/Equity,lower_better,1.376
+ACN,Accenture,Technology,Information Technology Services,13.342229199372056,3.261257458605936,0.056,0.09,0.24406,ROE,0.10656,25.035,Debt/Equity,lower_better,1.339
+ADBE,Adobe Inc.,Technology,Software - Application,14.035359116022098,8.800360272976063,0.127,0.079,0.62953997,ROE,0.28689,61.443,Debt/Equity,lower_better,0.751
+AMAT,Applied Materials,Technology,Semiconductor Equipment & Materials,47.9668458781362,16.58590240123935,0.248,0.428,0.41068,ROE,0.30052,25.537,Debt/Equity,lower_better,2.423
+AMD,Advanced Micro Devices,Technology,Semiconductors,129.08163265306123,12.284236847855114,0.501,1.595,0.10196,ROE,0.15577,6.361,Debt/Equity,lower_better,2.609
+AMGN,Amgen,Healthcare,Drug Manufacturers - General,25.68156766687079,19.397779833487512,0.095,0.649,0.91473,ROE,0.22951001,490.281,Debt/Equity,lower_better,1.371
+AMT,American Tower,Real Estate,REIT - Specialty,27.779032258064515,21.574596016535136,0.047,1.385,0.33914003,ROE,0.31083,438.721,Debt/Equity,lower_better,0.352
+AMZN,Amazon,Consumer Cyclical,Internet Retail,21.158704453441295,5.108100711548987,0.196,,,ROE,0.1744,45.617,Debt/Equity,lower_better,1.033
+AVGO,Broadcom,Technology,Semiconductors,67.54388984509467,21.2930005425936,0.479,0.854,0.37280998,ROE,0.38848,74.018,Debt/Equity,lower_better,2.238
+AXP,American Express,Financial Services,Credit Services,20.38872043662826,6.62026188835286,0.128,0.11,0.34377,ROE,0.16141,172.38,Debt/Equity,lower_better,1.553
+BA,Boeing,Industrials,Aerospace & Defense,80.98566308243727,29.283307413167442,0.08,,1.73537,ROE,0.025910001,790.875,Debt/Equity,lower_better,1.138
+BAC,Bank of America,Financial Services,Banks - Diversified,14.687356321839081,1.6239642112754817,0.168,0.341,0.111990005,ROE,0.29524,0.08888226469910644,Equity/Assets (substituted for D/E - bank/financial),higher_better,
+BKNG,Booking Holdings,Consumer Cyclical,Travel Services,22.75111111111111,,0.081,1.3,0.2038,ROA (substituted for ROE - negative equity),0.25527,,Debt/Equity,lower_better,1.094
+BLK,BlackRock,Financial Services,Asset Management,27.449389806173723,3.0860846264769815,0.306,0.196,0.122779995,ROE,0.24089001,23.192,Debt/Equity,lower_better,2.447
+BMY,Bristol Myers Squibb,Healthcare,Drug Manufacturers - General,14.235682819383259,5.915789473684209,0.057,1.531,0.46598998,ROE,0.18871,201.859,Debt/Equity,lower_better,1.532
+BNY,BNY Mellon,Financial Services,Banks - Diversified,19.168028004667445,2.792710086533721,0.131,0.269,0.14124,ROE,0.29413998,0.09382384077916578,Equity/Assets (substituted for D/E - bank/financial),higher_better,
+BRK.B,Berkshire Hathaway (Class B),Financial Services,Insurance - Diversified,12.52463549522373,1.4310760917832686,0.1,1.078,0.121199995,ROE,0.22296,17.142,Debt/Equity,lower_better,2.891
+C,Citigroup,Financial Services,Banks - Diversified,14.925646551724139,1.2071850651048475,0.155,0.61,0.08529,ROE,0.21832001,0.07989268410907413,Equity/Assets (substituted for D/E - bank/financial),higher_better,
+CAT,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,37.985781990521325,20.89564619723651,0.24,0.682,0.56972003,ROE,0.14511,232.783,Debt/Equity,lower_better,1.368
+CL,Colgate-Palmolive,Consumer Defensive,Household & Personal Products,35.51574803149606,304.7635135135135,0.049,-0.055,2.67367,ROE,0.096829996,1388.163,Debt/Equity,lower_better,1.026
+CMCSA,Comcast,Communication Services,Telecom Services,8.195512820512821,1.0102327051479594,-0.012,-0.668,0.114879996,ROE,0.08966,100.474,Debt/Equity,lower_better,0.796
+COF,Capital One,Financial Services,Credit Services,12.194383259911893,1.3192619996544717,,,0.09031,ROE,0.21867001,0.1698273117402008,Equity/Assets (substituted for D/E - bank/financial),higher_better,
+COP,ConocoPhillips,Energy,Oil & Gas E&P,16.873015873015873,2.344982260051106,0.355,1.07,0.1418,ROE,0.144,35.639,Debt/Equity,lower_better,1.542
+COST,Costco,Consumer Defensive,Discount Stores,47.91457286432161,25.578088953270026,0.215,0.455,0.29152,ROE,0.0301,60.257,Debt/Equity,lower_better,1.072
+CRM,Salesforce,Technology,Software - Application,21.529875986471254,4.568550991603072,0.133,0.522,0.16908,ROE,0.18733,124.282,Debt/Equity,lower_better,0.786
+CSCO,Cisco,Technology,Communication Equipment,33.9039039039039,8.866027956651484,0.176,0.52,0.27319,ROE,0.20951,58.731,Debt/Equity,lower_better,0.931
+CVS,CVS Health,Healthcare,Healthcare Plans,24.804749340369394,1.5074160186001764,0.071,1.888,0.06205,ROE,0.011849999,95.503,Debt/Equity,lower_better,0.866
+CVX,Chevron Corporation,Energy,Oil & Gas Integrated,19.213270142180093,2.09400826446281,,,0.12231,ROE,0.09834,18.959,Debt/Equity,lower_better,1.252
+DE,Deere & Company,Industrials,Farm & Heavy Construction Machinery,33.970554926387315,5.908970027677366,-0.111,-0.085,0.18349001,ROE,0.10104,376.022,Debt/Equity,lower_better,2.213
+DHR,Danaher Corporation,Healthcare,Diagnostics & Research,36.11942959001782,2.7087399406464723,0.055,0.597,0.07605,ROE,0.15948,52.97,Debt/Equity,lower_better,1.651
+DIS,The Walt Disney Company,Communication Services,Entertainment,21.209016393442624,1.6273073173799566,0.068,-0.483,0.0801,ROE,0.086990006,39.404,Debt/Equity,lower_better,0.709
+DUK,Duke Energy,Utilities,Utilities - Regulated Electric,18.58345864661654,1.7924172540829055,0.011,0.106,0.098570004,ROE,0.15995,162.155,Debt/Equity,lower_better,0.661
+EMR,Emerson Electric,Industrials,Specialty Industrial Machinery,36.41573033707865,4.43547283426851,0.07,0.23,0.128,ROE,0.13828,67.677,Debt/Equity,lower_better,0.896
+FDX,FedEx,Industrials,Integrated Freight & Logistics,17.870080862533694,2.5138969991582174,0.125,-0.043,0.14846,ROE,0.0468,135.697,Debt/Equity,lower_better,1.475
+GD,General Dynamics,Industrials,Aerospace & Defense,23.83546617915905,3.9389728096676735,0.081,0.134,0.17803,ROE,0.08179,35.335,Debt/Equity,lower_better,1.441
+GE,GE Aerospace,Industrials,Aerospace & Defense,43.56485849056604,21.729898241279923,0.211,0.194,0.48231998,ROE,0.17716,113.225,Debt/Equity,lower_better,0.982
+GEV,GE Vernova,Industrials,Specialty Industrial Machinery,33.251155624036976,24.033856776923933,0.219,0.328,0.82577,ROE,0.23035,28.364,Debt/Equity,lower_better,0.85
+GILD,Gilead Sciences,Healthcare,Drug Manufacturers - General,,14.574066302979436,0.102,,-0.2068,ROE,-0.10637999,223.465,Debt/Equity,lower_better,1.265
+GM,General Motors,Consumer Cyclical,Auto Manufacturers,38.0045045045045,1.19341971257214,0.019,-0.262,0.03164,ROE,0.01051,202.341,Debt/Equity,lower_better,1.136
+GOOG,Alphabet Inc. (Class C),Communication Services,Internet Content & Information,17.132463622679378,6.708778685947815,0.242,,,ROE,0.54771,18.859,Debt/Equity,lower_better,2.724
+GOOGL,Alphabet Inc. (Class A),Communication Services,Internet Content & Information,17.26041144004014,6.758880855077019,0.242,,,ROE,0.54771,18.859,Debt/Equity,lower_better,2.724
+GS,Goldman Sachs,Financial Services,Capital Markets,16.243974042027194,2.8688965236825656,0.425,0.923,0.16902,ROE,0.31039,725.381,Debt/Equity,lower_better,1.563
+HD,Home Depot,Consumer Cyclical,Home Improvement Retail,24.01421464108031,24.279965507329692,0.048,-0.043,1.2838,ROE,0.08411,459.356,Debt/Equity,lower_better,1.045
+HON,Honeywell,Industrials,Conglomerates,8.825,3.9230940208935317,0.043,,,ROE,0.21581,185.369,Debt/Equity,lower_better,1.211
+IBM,IBM,Technology,Information Technology Services,20.324156305506218,6.2582038941150735,0.011,-0.018,0.34460998,ROE,0.15522,188.97,Debt/Equity,lower_better,0.791
+INTC,Intel,Technology,Semiconductors,,5.961748948672158,0.254,,-0.10715,ROE,-0.19794,48.997,Debt/Equity,lower_better,1.604
+INTU,Intuit,Technology,Software - Application,20.463414634146346,4.461875955593964,0.104,0.107,0.22496,ROE,0.21907,33.448,Debt/Equity,lower_better,1.453
+ISRG,Intuitive Surgical,Healthcare,Medical Instruments & Supplies,44.76261467889908,7.603139974288052,0.185,0.265,0.17423001,ROE,0.28445998,0.0,"Debt/Equity (manually set to 0 - zero debt, data source returned null)",lower_better,4.963
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,29.413677130044842,7.435948305180819,0.066,-0.009,0.25742,ROE,0.21482,57.709,Debt/Equity,lower_better,1.089
+JPM,JPMorgan Chase,Financial Services,Banks - Diversified,15.36,2.7138421286097723,0.304,0.469,0.17789,ROE,0.34921002,0.08190874370042261,Equity/Assets (substituted for D/E - bank/financial),higher_better,
+KO,The Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic,25.582352941176474,10.35352934174503,0.067,0.169,0.42054,ROE,0.28558,115.519,Debt/Equity,lower_better,1.305
+LIN,Linde plc,Basic Materials,Specialty Chemicals,30.58220502901354,5.594965675057208,0.093,0.113,0.18400998,ROE,0.20435,68.947,Debt/Equity,lower_better,0.879
+LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,38.30236322434445,31.134150834166622,0.477,0.262,1.02286,ROE,0.33528998,162.071,Debt/Equity,lower_better,1.355
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,21.876934414148856,15.574733749540949,0.105,,0.89165,ROE,0.08163,234.238,Debt/Equity,lower_better,1.193
+LOW,Lowe's,Consumer Cyclical,Home Improvement Retail,18.2580372250423,,0.103,-0.007,0.12792,ROA (substituted for ROE - negative equity),0.075100005,,Debt/Equity,lower_better,1.093
+LRCX,Lam Research,Technology,Semiconductor Equipment & Materials,59.59098786828423,34.49784288150897,0.3,0.348,0.65066004,ROE,0.31272,33.049,Debt/Equity,lower_better,2.629
+MA,Mastercard,Financial Services,Credit Services,30.87644151565074,87.90806754221389,0.141,0.221,2.41202,ROE,0.46339,439.583,Debt/Equity,lower_better,1.061
+MCD,McDonald's,Consumer Cyclical,Restaurants,21.430992736077478,,0.037,0.057,0.1325,ROA (substituted for ROE - negative equity),0.3172,,Debt/Equity,lower_better,1.081
+MDLZ,Mondelez International,Consumer Defensive,Confectioners,37.68484848484849,2.988991972311686,0.041,1.449,0.13340001,ROE,0.08862001,82.643,Debt/Equity,lower_better,0.599
+MDT,Medtronic,Healthcare,Medical Devices,24.289544235924932,2.3448418655209897,0.099,0.183,0.098409995,ROE,0.13203,58.214,Debt/Equity,lower_better,2.126
+META,Meta Platforms,Communication Services,Internet Content & Information,21.446287222012817,5.549843932891144,0.28,-0.134,0.29848,ROE,0.29834998,42.997,Debt/Equity,lower_better,2.226
+MMM,3M,Industrials,Conglomerates,32.00888099467141,31.4832285115304,0.025,0.328,0.81891996,ROE,0.11902001,437.937,Debt/Equity,lower_better,1.24
+MO,Altria,Consumer Defensive,Tobacco,13.465263157894737,,0.012,-0.027,0.29548,ROA (substituted for ROE - negative equity),0.38999,,Debt/Equity,lower_better,0.518
+MRK,Merck & Co.,Healthcare,Drug Manufacturers - General,109.65322580645162,8.00482750500412,0.051,,0.06961,ROE,0.047659997,128.408,Debt/Equity,lower_better,1.323
+MS,Morgan Stanley,Financial Services,Capital Markets,17.626009693053312,3.2183891093051726,0.28,0.624,0.17969999,ROE,0.25897,517.282,Debt/Equity,lower_better,1.999
+MSFT,Microsoft,Technology,Software - Infrastructure,26.67129372570794,8.064299504742719,0.177,0.317,0.34039003,ROE,0.40305,29.118,Debt/Equity,lower_better,1.23
+MU,Micron Technology,Technology,Semiconductors,22.879918588873814,11.340581740738665,3.457,13.685,0.66638,ROE,0.55906,6.33,Debt/Equity,lower_better,3.425
+NEE,NextEra Energy,Utilities,Utilities - Regulated Electric,19.375280898876404,3.148094055790857,0.124,0.531,0.11677,ROE,0.32401,161.676,Debt/Equity,lower_better,0.534
+NFLX,"Netflix, Inc.",Communication Services,Entertainment,23.905660377358487,10.49854992404364,0.134,0.111,0.49541,ROE,0.28219,55.236,Debt/Equity,lower_better,1.142
+NKE,"Nike, Inc.",Consumer Cyclical,Footwear & Accessories,18.18139534883721,3.8996408619313656,-0.011,,0.22138001,ROE,0.066989996,74.289,Debt/Equity,lower_better,1.961
+NOW,ServiceNow,Technology,Software - Application,73.5625,9.722451676854453,0.24,-0.219,0.14244,ROE,0.11336,67.538,Debt/Equity,lower_better,0.701
+NVDA,Nvidia,Technology,Semiconductors,34.45788667687595,27.882280049566294,0.852,2.145,1.14288,ROE,0.62966,6.555,Debt/Equity,lower_better,3.441
+ORCL,Oracle Corporation,Technology,Software - Infrastructure,25.154373927958833,11.24616564417178,0.206,0.219,0.53376,ROE,0.25368,388.87,Debt/Equity,lower_better,1.115
+PEP,PepsiCo,Consumer Defensive,Beverages - Non-Alcoholic,18.141732283464567,8.545465784756136,0.064,1.37,0.51508,ROE,0.10785,238.949,Debt/Equity,lower_better,0.934
+PFE,Pfizer,Healthcare,Drug Manufacturers - General,35.35526315789474,1.7978054328917437,0.026,,0.05014,ROE,0.06804,74.253,Debt/Equity,lower_better,1.267
+PG,Procter & Gamble,Consumer Defensive,Household & Personal Products,21.554216867469883,6.236980868958906,0.015,-0.155,0.30290002,ROE,0.18437,64.49,Debt/Equity,lower_better,0.677
+PLTR,Palantir Technologies,Technology,Software - Infrastructure,147.4786324786325,42.416420845624394,0.928,2.154,0.38097,ROE,0.49005002,2.139,Debt/Equity,lower_better,7.228
+PM,Philip Morris International,Consumer Defensive,Tobacco,24.90148448043185,,0.104,-0.075,0.14591,ROA (substituted for ROE - negative equity),0.25559,,Debt/Equity,lower_better,0.98
+QCOM,Qualcomm,Technology,Semiconductors,18.74913294797688,6.197882829518095,-0.04,-0.23,0.33754003,ROE,0.21013,55.21,Debt/Equity,lower_better,2.016
+RTX,RTX Corporation,Industrials,Aerospace & Defense,39.02112676056338,4.500304568527919,0.145,0.287,0.12274,ROE,0.08276,57.02,Debt/Equity,lower_better,1.011
+SBUX,Starbucks,Consumer Cyclical,Restaurants,63.48235294117647,,-0.014,0.857,0.08022001,ROA (substituted for ROE - negative equity),0.05172,,Debt/Equity,lower_better,0.76
+SCHW,Charles Schwab Corporation,Financial Services,Capital Markets,19.96028880866426,4.349604688667742,0.209,0.426,0.20273,ROE,0.38793,151.106,Debt/Equity,lower_better,0.655
+SO,Southern Company,Utilities,Utilities - Regulated Electric,22.23855421686747,2.6830048258619685,0.001,0.304,0.114829995,ROE,0.15435,182.058,Debt/Equity,lower_better,0.787
+SPG,Simon Property Group,Real Estate,REIT - Retail,15.72127659574468,14.919235428725264,0.195,-0.125,1.20508,ROE,0.66571,503.504,Debt/Equity,lower_better,0.266
+T,AT&T,Communication Services,Telecom Services,8.145214521452147,1.5371200797209765,0.023,0.062,0.18339,ROE,0.16943,129.054,Debt/Equity,lower_better,0.971
+TMO,Thermo Fisher Scientific,Healthcare,Diagnostics & Research,31.563881401617248,4.109620770251205,0.105,0.094,0.13515,ROE,0.15036,80.575,Debt/Equity,lower_better,1.551
+TMUS,T-Mobile US,Communication Services,Telecom Services,18.841004184100417,3.440819133491251,0.079,0.053,0.17994,ROE,0.11455,214.035,Debt/Equity,lower_better,0.924
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,314.16666666666663,15.426233234826096,0.255,-0.03,0.046669997,ROE,0.03671,18.373,Debt/Equity,lower_better,1.941
+TXN,Texas Instruments,Technology,Semiconductors,44.623028391167196,14.344166708918523,0.228,0.518,0.35176,ROE,0.31111,78.036,Debt/Equity,lower_better,4.857
+UBER,Uber,Technology,Software - Application,16.445175438596493,5.600448095593726,0.122,0.855,0.3716,ROE,0.17345,51.872,Debt/Equity,lower_better,0.843
+UNH,UnitedHealth Group,Healthcare,Healthcare Plans,25.425449871465297,3.42952746690708,0.004,0.615,0.14152999,ROE,0.03135,69.211,Debt/Equity,lower_better,0.777
+UNP,Union Pacific Corporation,Industrials,Railroads,24.303079416531602,9.169010639598875,0.115,0.066,0.39696,ROE,0.28847,150.772,Debt/Equity,lower_better,0.986
+UPS,United Parcel Service,Industrials,Integrated Freight & Logistics,18.96282527881041,5.762214063823779,0.076,-0.53,0.29602,ROE,0.050819997,189.9,Debt/Equity,lower_better,1.179
+USB,U.S. Bancorp,Financial Services,Banks - Regional,12.948103792415171,1.6671378273495927,0.104,0.216,0.12623,ROE,0.29896,0.09416259234919007,Equity/Assets (substituted for D/E - bank/financial),higher_better,
+V,Visa Inc.,Financial Services,Credit Services,30.48768054375531,19.01642819289878,0.144,0.102,0.6119,ROE,0.50782,67.821,Debt/Equity,lower_better,0.985
+VZ,Verizon,Communication Services,Telecom Services,12.38659793814433,1.92147769070846,-0.007,-0.22,0.15842,ROE,0.11643,184.081,Debt/Equity,lower_better,0.604
+WFC,Wells Fargo,Financial Services,Banks - Diversified,12.723837209302326,1.6456743241718992,0.095,0.25,0.12575,ROE,0.27232,0.08429413891915363,Equity/Assets (substituted for D/E - bank/financial),higher_better,
+WMT,Walmart,Consumer Defensive,Discount Stores,40.11578947368421,9.64972991222147,0.073,0.194,0.24132,ROE,0.03135,74.816,Debt/Equity,lower_better,0.771
+XOM,ExxonMobil,Energy,Oil & Gas Integrated,20.28391959798995,2.5596068484464176,0.441,1.128,0.12584,ROE,0.09072,15.921,Debt/Equity,lower_better,1.135

@@ -1,0 +1,59 @@
+ticker,company_name,metric,type,detail
+ABBV,AbbVie,P/B (Valuation),fallback_known_cause_no_rule,"Negative book equity makes P/B undefined; same root cause as the ROE gap, but no substitution rule was requested for P/B."
+ABBV,AbbVie,EPS Growth (Growth),manual_exclusion,"290% EPS growth reflects recurring IPR&D impairment charges hitting the prior-year comparison quarters (-$1.50/share, -$0.71/share); full-year adjusted EPS actually declined 1.2%, the opposite of what the growth figure implies."
+ABBV,AbbVie,ROE -> ROA (Profitability),substitution,bookValue=-3.36 (negative) -> used ROA=0.1051
+ABBV,AbbVie,D/E (Financial Health),fallback_known_cause_no_rule,"bookValue=-3.36 (negative), not a bank -> no substitution rule applies"
+AMZN,Amazon,EPS Growth (Growth),manual_exclusion,"242% EPS growth driven by a confirmed $53.4B non-operating mark-to-market gain on its Anthropic investment stake; ex-gain EPS was ~$1.97, not $5.75."
+AMZN,Amazon,ROE (Profitability),manual_exclusion,TTM net income includes the $53.4B one-time Anthropic mark-to-market gain - see Growth flag.
+BA,Boeing,EPS Growth (Growth),fallback_unexplained,No value returned by Yahoo.
+BAC,Bank of America,D/E -> Equity/Assets (Financial Health),substitution,industry=Banks - Diversified -> used Equity/Assets=0.0889
+BAC,Bank of America,Current Ratio (Financial Health),fallback_known_cause_no_rule,bank/financial - current ratio not reported; no substitution rule defined for this metric
+BKNG,Booking Holdings,P/B (Valuation),fallback_known_cause_no_rule,"Negative book equity makes P/B undefined; same root cause as the ROE gap, but no substitution rule was requested for P/B."
+BKNG,Booking Holdings,ROE -> ROA (Profitability),substitution,bookValue=-14.23 (negative) -> used ROA=0.2038
+BKNG,Booking Holdings,D/E (Financial Health),fallback_known_cause_no_rule,"bookValue=-14.23 (negative), not a bank -> no substitution rule applies"
+BNY,BNY Mellon,D/E -> Equity/Assets (Financial Health),substitution,industry=Banks - Diversified -> used Equity/Assets=0.0938
+BNY,BNY Mellon,Current Ratio (Financial Health),fallback_known_cause_no_rule,bank/financial - current ratio not reported; no substitution rule defined for this metric
+C,Citigroup,D/E -> Equity/Assets (Financial Health),substitution,industry=Banks - Diversified -> used Equity/Assets=0.0799
+C,Citigroup,Current Ratio (Financial Health),fallback_known_cause_no_rule,bank/financial - current ratio not reported; no substitution rule defined for this metric
+COF,Capital One,Revenue Growth (Growth),manual_exclusion,"1,111% YoY figure is an M&A artifact (2025 Discover Financial Services acquisition), not organic growth - excluded by decision, not a data gap."
+COF,Capital One,EPS Growth (Growth),fallback_unexplained,No value returned by Yahoo.
+COF,Capital One,D/E -> Equity/Assets (Financial Health),substitution,industry=Credit Services -> used Equity/Assets=0.1698
+COF,Capital One,Current Ratio (Financial Health),fallback_known_cause_no_rule,bank/financial - current ratio not reported; no substitution rule defined for this metric
+CVX,Chevron Corporation,Revenue Growth (Growth),manual_exclusion,"53.5% YoY figure is inflated by the Hess Corp acquisition (closed 2025-07-18); the year-ago comparison quarter had no Hess contribution at all - excluded by decision, not a data gap."
+CVX,Chevron Corporation,EPS Growth (Growth),manual_exclusion,322% YoY figure is inflated by the Hess Corp acquisition (same distorted quarter pair as revenue growth) - confirmed via quarterly revenue/net income.
+GILD,Gilead Sciences,P/E (Valuation),fallback_unexplained,trailingEps=-2.65
+GILD,Gilead Sciences,EPS Growth (Growth),fallback_unexplained,No value returned by Yahoo.
+GOOG,Alphabet Inc. (Class C),EPS Growth (Growth),manual_exclusion,"298% net income growth driven by a confirmed ~$98-99B one-time unrealized gain on equity securities; comparable operating income grew 30%, not 298%."
+GOOG,Alphabet Inc. (Class C),ROE (Profitability),manual_exclusion,TTM net income includes the ~$98-99B one-time equity-securities gain - see Growth flag.
+GOOGL,Alphabet Inc. (Class A),EPS Growth (Growth),manual_exclusion,Same cause as GOOG (dual share class) - ~$98-99B one-time equity-securities gain.
+GOOGL,Alphabet Inc. (Class A),ROE (Profitability),manual_exclusion,TTM net income includes the ~$98-99B one-time equity-securities gain - see Growth flag.
+HON,Honeywell,EPS Growth (Growth),manual_exclusion,264% EPS growth driven by a confirmed $6.6B one-time gain on the deconsolidation of Quantinuum (tied to Honeywell's 3-way breakup); adjusted EPS grew ~10% at most.
+HON,Honeywell,ROE (Profitability),manual_exclusion,TTM net income includes the $6.6B one-time Quantinuum deconsolidation gain - see Growth flag.
+INTC,Intel,P/E (Valuation),fallback_unexplained,trailingEps=-2.09
+INTC,Intel,EPS Growth (Growth),fallback_unexplained,No value returned by Yahoo.
+ISRG,Intuitive Surgical,D/E manually set to 0 (Financial Health),manual_override,"Zero total debt confirmed via yfinance totalDebt field, balance sheet, and an independent public source; data source returned null instead of 0."
+JPM,JPMorgan Chase,D/E -> Equity/Assets (Financial Health),substitution,industry=Banks - Diversified -> used Equity/Assets=0.0819
+JPM,JPMorgan Chase,Current Ratio (Financial Health),fallback_known_cause_no_rule,bank/financial - current ratio not reported; no substitution rule defined for this metric
+LMT,Lockheed Martin,EPS Growth (Growth),manual_exclusion,"444% EPS growth is recovery from a confirmed $950M classified-program impairment plus $570M/$95M helicopter-program charges in the prior-year comparison quarter (~$5.83/share combined) - a depressed comparison base, not a repeatable trend."
+LOW,Lowe's,P/B (Valuation),fallback_known_cause_no_rule,"Negative book equity makes P/B undefined; same root cause as the ROE gap, but no substitution rule was requested for P/B."
+LOW,Lowe's,ROE -> ROA (Profitability),substitution,bookValue=-16.52 (negative) -> used ROA=0.1279
+LOW,Lowe's,D/E (Financial Health),fallback_known_cause_no_rule,"bookValue=-16.52 (negative), not a bank -> no substitution rule applies"
+MCD,McDonald's,P/B (Valuation),fallback_known_cause_no_rule,"Negative book equity makes P/B undefined; same root cause as the ROE gap, but no substitution rule was requested for P/B."
+MCD,McDonald's,ROE -> ROA (Profitability),substitution,bookValue=-1.45 (negative) -> used ROA=0.1325
+MCD,McDonald's,D/E (Financial Health),fallback_known_cause_no_rule,"bookValue=-1.45 (negative), not a bank -> no substitution rule applies"
+MO,Altria,P/B (Valuation),fallback_known_cause_no_rule,"Negative book equity makes P/B undefined; same root cause as the ROE gap, but no substitution rule was requested for P/B."
+MO,Altria,ROE -> ROA (Profitability),substitution,bookValue=-1.60 (negative) -> used ROA=0.2955
+MO,Altria,D/E (Financial Health),fallback_known_cause_no_rule,"bookValue=-1.60 (negative), not a bank -> no substitution rule applies"
+MRK,Merck & Co.,EPS Growth (Growth),fallback_unexplained,No value returned by Yahoo.
+NKE,"Nike, Inc.",EPS Growth (Growth),manual_exclusion,"428% EPS growth is doubly distorted: the prior-year quarter was depressed by tariffs and restructuring costs, and the current quarter included a one-time $0.52/share tariff-refund benefit - neither side of the comparison reflects a repeatable trend."
+PFE,Pfizer,EPS Growth (Growth),fallback_unexplained,No value returned by Yahoo.
+PM,Philip Morris International,P/B (Valuation),fallback_known_cause_no_rule,"Negative book equity makes P/B undefined; same root cause as the ROE gap, but no substitution rule was requested for P/B."
+PM,Philip Morris International,ROE -> ROA (Profitability),substitution,bookValue=-5.51 (negative) -> used ROA=0.1459
+PM,Philip Morris International,D/E (Financial Health),fallback_known_cause_no_rule,"bookValue=-5.51 (negative), not a bank -> no substitution rule applies"
+SBUX,Starbucks,P/B (Valuation),fallback_known_cause_no_rule,"Negative book equity makes P/B undefined; same root cause as the ROE gap, but no substitution rule was requested for P/B."
+SBUX,Starbucks,ROE -> ROA (Profitability),substitution,bookValue=-6.73 (negative) -> used ROA=0.0802
+SBUX,Starbucks,D/E (Financial Health),fallback_known_cause_no_rule,"bookValue=-6.73 (negative), not a bank -> no substitution rule applies"
+USB,U.S. Bancorp,D/E -> Equity/Assets (Financial Health),substitution,industry=Banks - Regional -> used Equity/Assets=0.0942
+USB,U.S. Bancorp,Current Ratio (Financial Health),fallback_known_cause_no_rule,bank/financial - current ratio not reported; no substitution rule defined for this metric
+WFC,Wells Fargo,D/E -> Equity/Assets (Financial Health),substitution,industry=Banks - Diversified -> used Equity/Assets=0.0843
+WFC,Wells Fargo,Current Ratio (Financial Health),fallback_known_cause_no_rule,bank/financial - current ratio not reported; no substitution rule defined for this metric

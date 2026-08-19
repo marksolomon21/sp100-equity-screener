@@ -1,0 +1,102 @@
+rank,ticker,company_name,sector,composite_score,valuation_score,growth_score,profitability_category_score,financial_health_score,flags
+1,GOOG,Alphabet Inc. (Class C),Communication Services,83.2,62.2,82.3,96.5,91.7,EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth); EXCLUDED (manual - one-time/non-recurring item): ROE (Profitability)
+2,GOOGL,Alphabet Inc. (Class A),Communication Services,82.9,61.2,82.3,96.5,91.7,EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth); EXCLUDED (manual - one-time/non-recurring item): ROE (Profitability)
+3,MU,Micron Technology,Technology,82.4,40.1,100.0,92.8,96.7,
+4,COF,Capital One,Financial Services,77.6,96.9,,35.9,100.0,EXCLUDED (manual - one-time/non-recurring item): Revenue Growth (Growth); EXCLUDED (unexplained): EPS Growth (Growth); SUBSTITUTED: D/E -> Equity/Assets (Financial Health); EXCLUDED (known cause): Current Ratio (Financial Health); CATEGORY EXCLUDED: Growth (remaining categories reweighted to ~33.3% each)
+5,NVDA,Nvidia,Technology,77.3,18.9,97.8,96.4,96.1,
+6,BRK.B,Berkshire Hathaway (Class B),Financial Services,74.2,95.3,65.4,42.0,93.9,
+7,PLTR,Palantir Technologies,Technology,71.3,2.6,98.9,84.1,99.4,
+8,COP,ConocoPhillips,Energy,71.2,82.4,89.1,37.4,75.8,
+9,USB,U.S. Bancorp,Financial Services,69.7,91.1,47.8,54.0,85.7,SUBSTITUTED: D/E -> Equity/Assets (Financial Health); EXCLUDED (known cause): Current Ratio (Financial Health)
+10,GS,Goldman Sachs,Financial Services,67.6,79.7,89.0,61.7,40.0,
+11,XOM,ExxonMobil,Energy,65.5,73.3,91.2,25.8,71.6,
+12,BAC,Bank of America,Financial Services,65.2,90.2,65.4,47.9,57.1,SUBSTITUTED: D/E -> Equity/Assets (Financial Health); EXCLUDED (known cause): Current Ratio (Financial Health)
+13,MS,Morgan Stanley,Financial Services,64.7,75.0,82.8,57.9,43.3,
+14,META,Meta Platforms,Communication Services,64.6,57.0,49.4,71.1,81.0,
+15,BLK,BlackRock,Financial Services,64.6,56.4,68.4,45.1,88.4,
+16,BNY,BNY Mellon,Financial Services,64.4,73.1,57.4,55.6,71.4,SUBSTITUTED: D/E -> Equity/Assets (Financial Health); EXCLUDED (known cause): Current Ratio (Financial Health)
+17,JPM,JPMorgan Chase,Financial Services,64.1,81.8,79.4,66.7,28.6,SUBSTITUTED: D/E -> Equity/Assets (Financial Health); EXCLUDED (known cause): Current Ratio (Financial Health)
+18,LRCX,Lam Research,Technology,64.1,7.7,76.6,85.4,86.5,
+19,AMAT,Applied Materials,Technology,64.0,15.7,75.3,78.2,86.7,
+20,MSFT,Microsoft,Technology,63.4,39.4,64.7,80.1,69.6,
+21,AVGO,Broadcom,Technology,63.1,12.0,88.8,81.6,70.1,
+22,ISRG,Intuitive Surgical,Healthcare,61.7,26.8,62.4,58.3,99.5,MANUAL OVERRIDE: D/E manually set to 0 (Financial Health)
+23,TXN,Texas Instruments,Technology,61.1,19.8,74.5,77.2,73.1,
+24,UBER,Uber,Technology,60.8,68.0,68.1,59.8,47.4,
+25,BMY,Bristol Myers Squibb,Healthcare,60.6,69.4,60.3,65.4,47.1,
+26,AMZN,Amazon,Consumer Cyclical,59.3,59.0,72.7,48.5,57.0,EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth); EXCLUDED (manual - one-time/non-recurring item): ROE (Profitability)
+27,INTU,Intuit,Technology,59.1,61.1,42.1,58.0,75.3,
+28,CVX,Chevron Corporation,Energy,58.5,76.9,,25.2,73.5,EXCLUDED (manual - one-time/non-recurring item): Revenue Growth (Growth); EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth); CATEGORY EXCLUDED: Growth (remaining categories reweighted to ~33.3% each)
+29,AMD,Advanced Micro Devices,Technology,58.4,14.8,96.2,29.0,93.5,
+30,WFC,Wells Fargo,Financial Services,57.4,92.2,46.3,48.1,42.9,SUBSTITUTED: D/E -> Equity/Assets (Financial Health); EXCLUDED (known cause): Current Ratio (Financial Health)
+31,ACN,Accenture,Technology,56.9,81.1,28.1,43.2,75.0,
+32,NFLX,"Netflix, Inc.",Communication Services,56.6,40.1,49.8,75.8,60.5,
+33,SCHW,Charles Schwab Corporation,Financial Services,56.4,64.2,70.1,70.8,20.4,
+34,LLY,Eli Lilly and Company,Healthcare,56.2,12.8,73.9,90.0,48.0,
+35,BKNG,Booking Holdings,Consumer Cyclical,56.0,53.5,63.8,60.0,46.8,EXCLUDED (known cause): P/B (Valuation); SUBSTITUTED: ROE -> ROA (Profitability); EXCLUDED (known cause): D/E (Financial Health)
+36,ADBE,Adobe Inc.,Technology,55.9,63.0,43.2,79.9,37.4,
+37,GEV,GE Vernova,Industrials,55.5,22.0,69.6,76.5,53.7,
+38,C,Citigroup,Financial Services,53.1,92.4,70.8,34.9,14.3,SUBSTITUTED: D/E -> Equity/Assets (Financial Health); EXCLUDED (known cause): Current Ratio (Financial Health)
+39,V,Visa Inc.,Financial Services,52.8,27.8,48.5,89.8,45.2,
+40,INTC,Intel,Technology,52.7,48.9,84.8,1.5,75.6,EXCLUDED (unexplained): P/E (Valuation); EXCLUDED (unexplained): EPS Growth (Growth)
+41,AXP,American Express,Financial Services,52.7,54.2,47.2,57.3,52.1,
+42,MDT,Medtronic,Healthcare,52.0,66.3,42.5,24.5,74.8,
+43,CSCO,Cisco,Technology,51.6,32.7,70.0,57.1,46.5,
+44,NEE,NextEra Energy,Utilities,51.5,70.0,64.1,53.9,18.2,
+45,AMGN,Amgen,Healthcare,51.0,29.7,60.1,77.1,37.0,
+46,GD,General Dynamics,Industrials,50.8,57.7,39.1,32.1,74.2,
+47,AAPL,Apple Inc.,Technology,50.7,15.8,61.8,83.6,41.6,
+48,QCOM,Qualcomm,Technology,50.5,60.3,4.5,60.7,76.5,
+49,ORCL,Oracle Corporation,Technology,50.4,36.6,61.0,73.9,30.3,
+50,CAT,Caterpillar Inc.,Industrials,50.4,18.6,80.4,61.1,41.6,
+51,DHR,Danaher Corporation,Healthcare,50.3,51.0,49.5,25.9,75.0,
+52,T,AT&T,Communication Services,49.9,96.8,20.9,48.0,33.8,
+53,CRM,Salesforce,Technology,49.9,57.5,66.5,47.4,28.1,
+54,HON,Honeywell,Industrials,49.6,81.4,19.2,57.4,40.3,EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth); EXCLUDED (manual - one-time/non-recurring item): ROE (Profitability)
+55,KO,The Coca-Cola Company,Consumer Defensive,49.6,36.6,35.3,75.3,51.0,
+56,SPG,Simon Property Group,Real Estate,49.3,54.1,42.2,97.4,3.4,
+57,MA,Mastercard,Financial Services,48.9,18.2,56.0,96.0,25.3,
+58,FDX,FedEx,Industrials,48.8,79.8,36.7,25.1,53.5,
+59,PEP,PepsiCo,Consumer Defensive,48.5,57.0,59.0,55.6,22.4,
+60,UNP,Union Pacific Corporation,Industrials,47.9,40.8,40.6,75.3,34.8,
+61,TMO,Thermo Fisher Scientific,Healthcare,46.7,48.0,41.6,36.8,60.2,
+62,MO,Altria,Consumer Defensive,46.6,90.9,15.9,76.5,3.2,EXCLUDED (known cause): P/B (Valuation); SUBSTITUTED: ROE -> ROA (Profitability); EXCLUDED (known cause): D/E (Financial Health)
+63,MCD,McDonald's,Consumer Cyclical,45.9,59.6,21.8,58.6,43.6,EXCLUDED (known cause): P/B (Valuation); SUBSTITUTED: ROE -> ROA (Profitability); EXCLUDED (known cause): D/E (Financial Health)
+64,LOW,Lowe's,Consumer Cyclical,44.7,74.7,35.3,22.9,45.7,EXCLUDED (known cause): P/B (Valuation); SUBSTITUTED: ROE -> ROA (Profitability); EXCLUDED (known cause): D/E (Financial Health)
+65,LMT,Lockheed Martin,Industrials,44.6,38.4,51.0,53.8,35.2,EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth)
+66,JNJ,Johnson & Johnson,Healthcare,44.6,39.4,25.6,57.6,55.7,
+67,LIN,Linde plc,Basic Materials,44.2,44.8,39.2,52.5,40.4,
+68,GE,GE Aerospace,Industrials,44.0,14.5,60.0,64.4,37.2,
+69,NKE,"Nike, Inc.",Consumer Cyclical,44.0,70.9,5.1,34.3,65.7,EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth)
+70,CVS,CVS Health,Healthcare,43.5,70.6,64.4,5.1,34.1,
+71,RTX,RTX Corporation,Industrials,43.2,37.8,60.8,21.8,52.5,
+72,COST,Costco,Consumer Defensive,42.5,11.4,72.3,33.4,52.9,
+73,ABT,Abbott Laboratories,Healthcare,42.1,46.6,31.6,25.6,64.5,
+74,TMUS,T-Mobile US,Communication Services,41.0,69.9,30.3,40.1,23.6,
+75,AMT,American Tower,Real Estate,40.9,26.6,56.1,74.6,6.2,
+76,PM,Philip Morris International,Consumer Defensive,40.6,45.5,31.7,53.3,31.9,EXCLUDED (known cause): P/B (Valuation); SUBSTITUTED: ROE -> ROA (Profitability); EXCLUDED (known cause): D/E (Financial Health)
+77,EMR,Emerson Electric,Industrials,39.5,41.4,40.9,33.8,42.0,
+78,TSLA,"Tesla, Inc.",Consumer Cyclical,39.2,11.7,52.7,6.5,85.9,
+79,MDLZ,Mondelez International,Consumer Defensive,39.0,47.8,55.6,27.4,25.1,
+80,UNH,UnitedHealth Group,Healthcare,38.9,56.3,42.5,21.8,35.0,
+81,PG,Procter & Gamble,Consumer Defensive,38.8,51.7,11.2,57.7,34.7,
+82,UPS,United Parcel Service,Industrials,38.8,61.4,18.3,37.4,38.1,
+83,CMCSA,Comcast,Communication Services,38.8,99.5,2.6,21.7,31.4,
+84,MMM,3M,Industrials,38.5,19.4,38.3,61.7,34.5,
+85,SO,Southern Company,Utilities,38.2,67.2,32.8,30.1,22.8,
+86,DIS,The Walt Disney Company,Communication Services,38.1,76.0,16.9,15.0,44.4,
+87,DUK,Duke Energy,Utilities,37.9,81.0,22.0,29.5,19.2,
+88,VZ,Verizon,Communication Services,37.9,91.1,7.1,37.0,16.4,
+89,IBM,IBM,Technology,37.1,55.2,15.7,55.8,21.6,
+90,PFE,Pfizer,Healthcare,34.6,56.2,16.2,10.0,56.2,EXCLUDED (unexplained): EPS Growth (Growth)
+91,DE,Deere & Company,Industrials,34.0,40.2,7.4,39.1,49.4,
+92,NOW,ServiceNow,Technology,33.2,19.0,44.7,34.4,34.6,
+93,HD,Home Depot,Consumer Cyclical,33.0,30.6,19.5,57.8,24.2,
+94,WMT,Walmart,Consumer Defensive,31.9,24.6,38.8,32.1,32.2,
+95,BA,Boeing,Industrials,30.3,6.8,36.4,51.4,26.7,EXCLUDED (unexplained): EPS Growth (Growth)
+96,CL,Colgate-Palmolive,Consumer Defensive,28.5,12.7,19.2,62.4,19.7,
+97,GILD,Gilead Sciences,Healthcare,27.5,24.5,44.9,1.5,39.0,EXCLUDED (unexplained): P/E (Valuation); EXCLUDED (unexplained): EPS Growth (Growth)
+98,GM,General Motors,Consumer Cyclical,26.7,59.1,9.4,3.0,35.3,
+99,MRK,Merck & Co.,Healthcare,26.1,21.7,23.2,9.1,50.3,EXCLUDED (unexplained): EPS Growth (Growth)
+100,ABBV,AbbVie,Healthcare,23.6,7.1,44.9,21.1,21.3,EXCLUDED (known cause): P/B (Valuation); EXCLUDED (manual - one-time/non-recurring item): EPS Growth (Growth); SUBSTITUTED: ROE -> ROA (Profitability); EXCLUDED (known cause): D/E (Financial Health)
+101,SBUX,Starbucks,Consumer Cyclical,19.5,9.1,43.5,11.6,13.8,EXCLUDED (known cause): P/B (Valuation); SUBSTITUTED: ROE -> ROA (Profitability); EXCLUDED (known cause): D/E (Financial Health)
